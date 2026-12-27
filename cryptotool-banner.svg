@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="CryptoTool Suite - Interactive Cryptography Lab">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#100d1f"/>
+      <stop offset="55%" stop-color="#16122e"/>
+      <stop offset="100%" stop-color="#0d172e"/>
+    </linearGradient>
+    <radialGradient id="g" cx="86%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#8b6bff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8b6bff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="260" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#g)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="17.5" fill="none" stroke="#8b6bff" stroke-opacity="0.26" stroke-width="1.5"/>
+
+  <!-- Right algorithm grid card -->
+  <g transform="translate(804, 48)" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">
+    <rect width="106" height="68" rx="10" fill="#8b6bff" fill-opacity="0.14" stroke="#8b6bff" stroke-opacity="0.32"/>
+    <text x="53" y="40" text-anchor="middle" fill="#c4b5fd">DES</text>
+
+    <rect x="118" y="0" width="106" height="68" rx="10" fill="#6b97ff" fill-opacity="0.14" stroke="#6b97ff" stroke-opacity="0.32"/>
+    <text x="171" y="40" text-anchor="middle" fill="#93c5fd">SHA-1</text>
+
+    <rect x="236" y="0" width="106" height="68" rx="10" fill="#4bd6a3" fill-opacity="0.12" stroke="#4bd6a3" stroke-opacity="0.3"/>
+    <text x="289" y="40" text-anchor="middle" fill="#6ee7b7">RSA</text>
+
+    <rect x="0" y="82" width="106" height="68" rx="10" fill="#6b97ff" fill-opacity="0.14" stroke="#6b97ff" stroke-opacity="0.32"/>
+    <text x="53" y="122" text-anchor="middle" fill="#93c5fd">D-H</text>
+
+    <rect x="118" y="82" width="106" height="68" rx="10" fill="#8b6bff" fill-opacity="0.14" stroke="#8b6bff" stroke-opacity="0.32"/>
+    <text x="171" y="122" text-anchor="middle" fill="#c4b5fd">RC4</text>
+
+    <rect x="236" y="82" width="106" height="68" rx="10" fill="#6b97ff" fill-opacity="0.18" stroke="#8b6bff" stroke-opacity="0.4"/>
+    <text x="289" y="122" text-anchor="middle" fill="#e0e7ff">ChaCha20</text>
+  </g>
+
+  <!-- Left text -->
+  <g transform="translate(56, 54)">
+    <text x="0" y="0" fill="#c4b5fd" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.4">INTERACTIVE CRYPTOGRAPHY LAB</text>
+    <text x="0" y="52" fill="#f1f5ff" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="38" font-weight="800" letter-spacing="-0.8">CryptoTool Suite</text>
+    <text x="0" y="90" fill="#a2aec7" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="16">Animated step-by-step encryption, decryption &amp; execution tracer</text>
+
+    <!-- Pills -->
+    <g transform="translate(0, 118)" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="600">
+      <rect x="0" y="0" width="72" height="28" rx="7" fill="#6b97ff" fill-opacity="0.14" stroke="#6b97ff" stroke-opacity="0.3"/>
+      <text x="36" y="18" text-anchor="middle" fill="#93c5fd">React</text>
+      <rect x="82" y="0" width="102" height="28" rx="7" fill="#8b6bff" fill-opacity="0.14" stroke="#8b6bff" stroke-opacity="0.3"/>
+      <text x="133" y="18" text-anchor="middle" fill="#c4b5fd">TypeScript</text>
+      <rect x="194" y="0" width="60" height="28" rx="7" fill="#6b97ff" fill-opacity="0.14" stroke="#6b97ff" stroke-opacity="0.3"/>
+      <text x="224" y="18" text-anchor="middle" fill="#93c5fd">Vite</text>
+      <rect x="264" y="0" width="112" height="28" rx="7" fill="#4bd6a3" fill-opacity="0.12" stroke="#4bd6a3" stroke-opacity="0.3"/>
+      <text x="320" y="18" text-anchor="middle" fill="#6ee7b7">Tailwind CSS</text>
+      <rect x="386" y="0" width="76" height="28" rx="7" fill="#8b6bff" fill-opacity="0.14" stroke="#8b6bff" stroke-opacity="0.3"/>
+      <text x="424" y="18" text-anchor="middle" fill="#c4b5fd">Python</text>
+    </g>
+  </g>
+</svg>
