@@ -172,11 +172,8 @@
         <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3.5; 0,0" dur="4.5s" repeatCount="indefinite"/>
         <text x="0" y="72" fill="#9aa6bd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="500">$ whoami  →  <tspan fill="#6b97ff">Hi, I'm</tspan></text>
 
-        <!-- Main animated gradient name + blinking cursor -->
+        <!-- Main animated gradient name -->
         <text x="0" y="130" fill="url(#nameGrad)" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="52" font-weight="800" letter-spacing="-1.2">Mohammed AbdAlazim</text>
-        <rect x="572" y="92" width="4" height="44" rx="2" fill="#6b97ff">
-          <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1.1s" repeatCount="indefinite"/>
-        </rect>
       </g>
 
       <!-- Role line -->
