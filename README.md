@@ -15,9 +15,9 @@
 </a>
 
 <h2>🔐 CryptoTool Suite</h2>
-<p>Interactive, animated cryptography lab (DES, SHA-1, RSA, Diffie-Hellman, RC4, ChaCha20) with step-by-step execution visualization and encrypt/decrypt modes. Also available as a <a href="https://github.com/MV0x404T/crypto-tool-suite" target="_blank" rel="noreferrer nofollow">pure-Python desktop app</a>.</p>
-<a href="https://github.com/MV0x404T/cryptotool-suite-web" target="_blank" rel="noreferrer nofollow">
-  <img src="cryptotool-banner.svg" alt="CryptoTool Suite – Interactive Cryptography Lab" width="100%">
+<p>Interactive, animated cryptography lab (AES, DES, SHA-1, RSA, Diffie-Hellman, RC4, ChaCha20) with step-by-step execution visualization, encrypt/decrypt modes, and a built-in Study Guide. Try the <a href="https://mv0x404t.github.io/cryptotool-suite-web/" target="_blank" rel="noreferrer nofollow">live demo</a> or check the <a href="https://github.com/MV0x404T/crypto-tool-suite" target="_blank" rel="noreferrer nofollow">pure-Python desktop app</a>.</p>
+<a href="https://mv0x404t.github.io/cryptotool-suite-web/" target="_blank" rel="noreferrer nofollow">
+  <img src="cryptotool-banner.svg" alt="CryptoTool Suite – Interactive Cryptography Lab with AES and Study Guide" width="100%">
 </a>
 
 <h2>🧰 Skills &amp; Tools</h2>
